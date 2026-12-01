@@ -1,0 +1,10 @@
+param_classifier__max_depth,param_classifier__min_samples_leaf,mean_train_balanced_accuracy,mean_test_balanced_accuracy,Overfitting Gap
+15,4,0.9761,0.6205,0.3556
+10,10,0.8509,0.6175,0.2334
+10,4,0.8972,0.6168,0.2803
+15,10,0.911,0.6155,0.2955
+15,20,0.8261,0.6108,0.2153
+10,20,0.7963,0.6076,0.1887
+5,10,0.7074,0.6014,0.106
+5,4,0.7243,0.599,0.1253
+5,20,0.6935,0.5918,0.1017

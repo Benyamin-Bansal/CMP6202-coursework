@@ -1,0 +1,3 @@
+Model,Balanced Accuracy,F1-score,ROC-AUC
+Original Random Forest,0.614,0.4535,0.6772
+Tuned Random Forest,0.635,0.5114,0.6877

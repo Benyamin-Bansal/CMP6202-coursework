@@ -1,0 +1,10 @@
+Feature,Mean Importance,Standard Deviation
+ph,0.1131,0.0183
+Sulfate,0.084,0.016
+Hardness,0.0455,0.0147
+Chloramines,0.0344,0.0078
+Solids,0.024,0.0086
+Trihalomethanes,0.0188,0.0087
+Conductivity,0.0176,0.0062
+Organic_carbon,0.0004,0.0043
+Turbidity,-0.0024,0.0068

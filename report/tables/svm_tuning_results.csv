@@ -1,0 +1,7 @@
+param_classifier__C,param_classifier__class_weight,mean_train_balanced_accuracy,mean_test_balanced_accuracy,mean_test_f1,mean_test_roc_auc
+1,balanced,0.7504,0.6492,0.5704,0.7036
+10,balanced,0.8438,0.6376,0.5639,0.6951
+10,,0.8217,0.633,0.5146,0.7023
+1,,0.6788,0.6102,0.4161,0.7019
+0.1,balanced,0.6535,0.6051,0.5011,0.6481
+0.1,,0.504,0.502,0.0077,0.69

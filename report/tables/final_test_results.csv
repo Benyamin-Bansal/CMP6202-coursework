@@ -1,0 +1,8 @@
+Metric,Result
+Selected Threshold,0.5352
+Accuracy,0.6723
+Balanced Accuracy,0.6075
+Precision,0.6723
+Recall,0.3125
+F1-score,0.4267
+ROC-AUC,0.6633
